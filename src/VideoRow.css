@@ -1,0 +1,49 @@
+.videoRow {
+  display: flex;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.videoRow > img {
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+}
+
+.videoRow_text {
+  margin-top: 10px;
+  margin-left: 14px;
+}
+
+.videoRow_text > h3 {
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  justify-content: space-between;
+}
+
+.videoRow_text > p {
+  font-size: 12px;
+  font-weight: 500;
+  color: #606060;
+  margin-bottom: 10px;
+}
+.videoRow_info {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: #606060;
+  margin-bottom: 10px;
+}
+
+.videoRow_info > p {
+  margin-left: 10px;
+}
+
+.videoRow_desc {
+  display: flex;
+  color: #606060;
+  font-size: 12px;
+  font-weight: 500;
+}

@@ -1,0 +1,30 @@
+.videoCard {
+  margin-bottom: 30px;
+  width: 320px;
+}
+
+.videoCard_thumbnail {
+  width: 300px;
+  height: 180px;
+  border-radius: 10px;
+}
+
+.videoCard_info {
+  display: flex;
+  margin-top: 10px;
+  padding-right: 30px;
+}
+
+.videoCard_text {
+  margin-left: 15px;
+}
+
+.videoCard_text > h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.videoCard_text > p {
+  font-size: 14px;
+  color: grey;
+}

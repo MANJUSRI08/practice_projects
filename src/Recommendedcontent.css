@@ -1,0 +1,16 @@
+.recommendedcontent {
+  flex: 0.8;
+  padding: 20px 10px;
+  padding-bottom: 0;
+  margin-left: 10px;
+}
+
+.recommendedcontent > h2 {
+  margin-left: 5px;
+  margin-bottom: 20px;
+}
+
+.recommendedcontent_videos {
+  display: flex;
+  flex-wrap: wrap;
+}

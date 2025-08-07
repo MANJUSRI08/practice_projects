@@ -1,0 +1,42 @@
+.sidebarrow {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.sidebarrow-icon {
+  color: gray;
+  font-size: large;
+}
+
+.sidebarrow-title {
+  flex: 1;
+  margin-left: 20px;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.sidebarrow:hover {
+  background-color: lightgray;
+  cursor: pointer;
+}
+
+.sidebarrow:hover > .sidebarrow-icon {
+  color: red;
+}
+
+.sidebarrow:hover > .sidebarrow-title {
+  font-weight: bold;
+}
+
+.sidebarrow.selected {
+  background-color: lightgray;
+}
+
+.sidebarrow.selected > .sidebarrow-icon {
+  color: red;
+}
+
+.sidebarrow.selected > .sidebarrow-title {
+  font-weight: bold;
+}
